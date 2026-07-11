@@ -1,0 +1,3 @@
+# AFTC (All For THe Code) AI CLI Tool
+
+Coming soon...

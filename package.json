@@ -1,0 +1,18 @@
+{
+  "name": "aftc",
+  "version": "0.0.1",
+  "description": "AFTC (All For The Code) AI CLI Tool",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "AFTC",
+    "AI",
+    "CLI",
+    "Tool"
+  ],
+  "author": "Darcey Lloyd",
+  "license": "ISC",
+  "type": "commonjs"
+}
